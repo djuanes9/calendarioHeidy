@@ -88,16 +88,10 @@ export default function App() {
                 disabled={!desbloqueado}
                 aria-label={`Día ${dia}${desbloqueado ? ", abrir nota" : ", todavía cerrado"}`}
               >
+                <span className="papel-lazo" aria-hidden="true" />
                 <span className="dia-numero">{String(dia).padStart(2, "0")}</span>
-                {leido ? (
-                  <span className="dia-corazon" aria-hidden="true">♥</span>
-                ) : (
-                  <span className="regalo-icono" aria-hidden="true">
-                    <span className="regalo-lazo" />
-                  </span>
-                )}
                 <span className="dia-estado">
-                  {leido ? "Leída" : desbloqueado ? "Descubrir" : "Pronto"}
+                  {leido ? "Leída" : desbloqueado ? "Abrir notita" : "Pronto"}
                 </span>
               </button>
             );
