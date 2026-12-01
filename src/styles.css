@@ -1,0 +1,489 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+/* ===== Paleta pastel (énfasis rosa) ===== */
+:root{
+  --bg: #fff6fb;
+  --bg-grad-1: #ffe9f3;
+  --bg-grad-2: #fff7e6;
+
+  --card: #ffffff;
+  --text: #2a2a2a;
+  --muted: #7a7a7a;
+
+  --pink-strong: #ff3f93;
+  --pink-mid:    #ff5aa7;
+  --pink-soft:   #ffe3ec;
+  --pink-dark:   #a1003a;
+
+  --yellow-mid:  #ffd166;
+  --yellow-deep: #ffbe3b;
+
+  --shadow: 0 20px 60px rgba(0,0,0,.08);
+  --radius: 16px;
+
+  /* Tamaños para letras IG */
+  --ig-en-size: clamp(16px, 2.0vw + 8px, 22px);
+  --ig-es-size: clamp(14px, 1.6vw + 6px, 18px);
+  --ig-en-center: clamp(22px, 3.2vw + 10px, 34px);
+  --ig-es-center: clamp(16px, 2.4vw + 8px, 22px);
+
+  /* Easing suave */
+  --easing: cubic-bezier(.22,.61,.36,1);
+}
+
+*{ box-sizing: border-box; }
+html, body, #root{ height: 100%; }
+body{
+  margin:0;
+  font-family: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background:
+    radial-gradient(1200px 600px at 20% -10%, var(--bg-grad-2) 0%, transparent 60%),
+    radial-gradient(1200px 600px at 120% 10%, var(--bg-grad-1) 0%, transparent 60%),
+    var(--bg);
+  color: var(--text);
+}
+
+/* ===== Contenedores ===== */
+.wrap{
+  min-height: 100%;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.centro{
+  max-width: 720px;
+  width: 100%;
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 32px 28px;
+  text-align: center;
+  animation: rise .6s var(--easing) both;
+}
+
+h1,h2{ margin: 0 0 8px; }
+h1{ font-weight: 700; letter-spacing: .4px; }
+h2{ font-weight: 700; }
+
+.intro{
+  color: var(--text);
+  opacity: .9;
+  line-height: 1.7;
+  margin: 12px auto 22px;
+}
+
+/* ===== Botones y acciones ===== */
+.acciones{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  justify-content: center;
+  margin: 16px 0 4px;
+}
+.hero-actions { margin-top: 18px; }
+.sub-actions  { margin-top: 6px; }
+
+.btn{
+  border: 0;
+  border-radius: 999px;
+  padding: 12px 18px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform .06s ease, box-shadow .2s ease, background .2s ease, filter .2s ease;
+  box-shadow: 0 10px 22px rgba(0,0,0,.08);
+  letter-spacing: .2px;
+}
+.btn-lg{ padding: 14px 22px; font-size: 16px; }
+
+.btn:focus-visible, .pill:focus-visible, .input-date:focus-visible{
+  outline: 3px solid rgba(255,77,157,.35);
+  outline-offset: 2px;
+}
+
+.btn:hover{ transform: translateY(-2px); }
+.btn:active{ transform: translateY(0); }
+
+/* Principal: rosa con gradiente */
+.btn.principal{
+  background: linear-gradient(180deg, var(--pink-mid), var(--pink-strong));
+  color: #fff;
+}
+
+/* Secundario: amarillo pastel */
+.btn.secundario{
+  background: linear-gradient(180deg, var(--yellow-mid), var(--yellow-deep));
+  color: #3d2b00;
+}
+
+/* Fantasma / neutro */
+.btn.fantasma{
+  background: #f6f6f9;
+  color: #333;
+  border: 1px solid #ececf3;
+}
+
+/* Pastillas utilitarias */
+.pill{
+  border: 0;
+  background: #f5f5fa;
+  color:#333;
+  border-radius: 999px;
+  padding: 9px 14px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 8px 18px rgba(0,0,0,.06);
+  transition: transform .06s ease, filter .2s ease, box-shadow .2s ease;
+}
+.pill:hover{ transform: translateY(-1px); }
+.pill.danger{ background: var(--pink-soft); color: var(--pink-dark); }
+
+/* Badge contador */
+.badge{
+  display: inline-block;
+  background: var(--pink-dark);
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  opacity: .95;
+}
+
+.topbar{ display:flex; align-items:center; gap:12px; }
+.spacer{ flex:1; }
+
+/* ===== Carta ===== */
+.carta{
+  width: min(760px, 100%);
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 20px 20px 10px;
+  animation: rise .5s var(--easing) both;
+}
+.carta:hover{
+  background:
+    radial-gradient(26px 26px at 96% 14%, rgba(255,63,147,.08), transparent 60%),
+    var(--card);
+}
+
+.contenido{
+  min-height: 42vh;
+  display: grid;
+  place-items: center;
+  padding: 8px 10px 0;
+}
+
+.razon{
+  font-size: clamp(20px, 2.6vw + 10px, 32px);
+  line-height: 1.5;
+  margin: 10px 6px;
+  text-wrap: pretty;
+}
+
+.botonera{
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 0 4px;
+}
+
+.tap{
+  text-align: center;
+  color: var(--muted);
+  font-size: 12px;
+  margin: 0 0 8px;
+}
+
+.mini{
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* ===== Animación base ===== */
+@keyframes rise{
+  from { transform: translateY(8px); opacity: 0; }
+  to   { transform: translateY(0); opacity: 1; }
+}
+
+/* ===== Gate (contraseña con fecha) ===== */
+.gate .gate-row{
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 12px 0 6px;
+}
+.input-date{
+  appearance: none;
+  -webkit-appearance: none;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-size: 16px;
+  box-shadow: 0 6px 16px rgba(0,0,0,.05);
+  background: #fff;
+}
+.error{
+  color: var(--pink-dark);
+  font-weight: 700;
+  margin-top: 6px;
+}
+
+/* ===== Galería global ===== */
+.galeria-wrap{
+  max-width: 1040px;
+  width: 100%;
+  text-align: left;
+}
+.galeria-top{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.galeria{
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+}
+.mini-card{
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 10px;
+  align-items: start;
+  width: 100%;
+  text-align: left;
+  background: #fff;
+  border: 1px solid #f0f0f3;
+  border-radius: 14px;
+  padding: 12px;
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  transition: transform .06s ease, box-shadow .2s ease, background .2s ease;
+}
+.mini-card:hover{ transform: translateY(-2px); }
+.mini-num{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  padding: 0 8px;
+  font-weight: 700;
+  font-size: 14px;
+  background: var(--pink-soft);
+  color: var(--pink-dark);
+}
+.mini-text{
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  line-height: 1.4;
+  font-size: 14px;
+  color: #333;
+}
+
+/* ===== Responsive: botones full-width en móviles pequeños ===== */
+@media (max-width: 420px){
+  .btn, .btn-lg, .pill { width: 100%; }
+}
+
+/* ===== Refuerzos (aclaraciones/promesas) ===== */
+.refuerzo-box{
+  margin: 12px auto 0;
+  padding: 10px 12px;
+  border: 1px dashed #ffd1e6;
+  background: #fff7fc;
+  border-radius: 12px;
+}
+.refuerzo-line{
+  display: grid;
+  grid-template-columns: 18px 1fr;
+  align-items: start;
+  gap: 8px;
+  padding: 4px 0;
+}
+.refuerzo-dot{ color: var(--pink-dark); opacity: .9; }
+.refuerzo-text{
+  color: #a1003a;
+  line-height: 1.5;
+  font-style: italic;
+}
+
+/* ===== Popup de letra (base) ===== */
+.lyrics-backdrop{
+  position: fixed; inset: 0;
+  background: rgba(0,0,0,.35);
+  display: grid; place-items: center;
+  padding: 16px;
+  z-index: 50;
+}
+.lyrics-modal{
+  width: min(760px, 100%);
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+}
+.lyrics-header{
+  padding: 12px 14px;
+  display: flex; align-items: center;
+  gap: 10px;
+  background: #fff6fb;
+}
+.lyrics-controls{
+  padding: 10px 14px 16px;
+  background: #fff;
+}
+.time-row{
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 10px;
+  align-items: center;
+}
+.time-slider{ width: 100%; }
+
+/* ===== Fondo estético del cuerpo IG ===== */
+.lyrics-ig-body{
+  display: grid; place-items: center;
+  background:
+    radial-gradient(800px 300px at 20% -10%, var(--bg-grad-2) 0%, transparent 60%),
+    radial-gradient(800px 300px at 120% 10%, var(--bg-grad-1) 0%, transparent 60%),
+    var(--bg);
+  padding: 24px;
+}
+
+/* ========== Lyrics IG (3 líneas, estilo Instagram) ========== */
+.lyrics-modal.ig{
+  grid-template-rows: auto 1fr auto;
+}
+
+.ig-3lines{
+  display: grid;
+  gap: 14px;
+  margin: 12px 0 8px;
+  padding: 0 16px;
+  text-align: center;
+}
+
+.ig-line{
+  padding: 10px 8px;
+  border-radius: 14px;
+  will-change: transform, opacity, filter;
+  transition: transform .26s var(--easing), opacity .26s var(--easing), filter .26s var(--easing), box-shadow .26s var(--easing), background .26s var(--easing);
+}
+
+.ig-faded{
+  opacity: .55;
+  filter: blur(.15px);
+  cursor: pointer;
+  background: #fff; /* ligera tarjeta */
+  box-shadow: 0 6px 18px rgba(0,0,0,.04);
+}
+
+.ig-center{
+  background: #fff;
+  box-shadow: 0 14px 30px rgba(0,0,0,.10);
+  transform: scale(1.02);
+  animation: pop .28s var(--easing);
+}
+
+@keyframes pop{
+  0%   { transform: scale(.98); opacity:.85; }
+  60%  { transform: scale(1.025); opacity:1; }
+  100% { transform: scale(1.02); opacity:1; }
+}
+
+/* Tipografía: centro más grande, laterales más pequeñas */
+.ig-line .ig-en{ 
+  font-weight: 700; 
+  line-height: 1.35; 
+  color: #2a2a2a; 
+}
+.ig-line .ig-es{ 
+  margin-top: 4px; 
+  font-style: italic; 
+  line-height: 1.32; 
+  color: var(--pink-dark); 
+}
+
+/* Tamaños por estado */
+.ig-faded .ig-en { font-size: var(--ig-en-size); }
+.ig-faded .ig-es { font-size: var(--ig-es-size); }
+
+.ig-center .ig-en { font-size: var(--ig-en-center); }
+.ig-center .ig-es { font-size: var(--ig-es-center); }
+
+/* Botonera debajo del verso (ya sin ±10s) */
+.lyrics-controls .acciones .pill{
+  box-shadow: 0 8px 18px rgba(0,0,0,.06);
+}
+
+/* ===== Actualización para Invitación de San Valentín ===== */
+
+/* Contenedor del Gate para que el botón pueda moverse libremente */
+.valentine-gate {
+  position: relative;
+  min-height: 400px; /* Asegura espacio para que los botones respiren */
+  overflow: visible; /* Permite que el botón NO se mueva por fuera si es necesario */
+}
+
+.decoracion-corazones {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  display: block;
+  animation: floating 3s ease-in-out infinite;
+}
+
+@keyframes floating {
+  0%, 100% { transform: translateY(0px) scale(1); }
+  50% { transform: translateY(-15px) scale(1.1); }
+}
+
+/* Contenedor de botones interactivos */
+.gate-row-interactiva {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  margin-top: 30px;
+  position: relative; /* Referencia para el botón que huye */
+}
+
+/* Estilo específico para el botón que huye */
+.btn-escape {
+  transition: all 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  z-index: 100;
+  white-space: nowrap;
+}
+
+/* Mejora para el botón SI para que destaque más */
+.btn-si {
+  padding: 16px 45px !important;
+  font-size: 1.4rem !important;
+  background: linear-gradient(135deg, #ff3f93, #ff85b9) !important;
+  box-shadow: 0 15px 30px rgba(255, 63, 147, 0.3) !important;
+}
+
+/* Animación de entrada suave para la pregunta */
+.pregunta-titulo {
+  font-size: clamp(1.5rem, 4vw, 2.2rem);
+  font-weight: 700;
+  color: var(--pink-dark);
+  margin-bottom: 20px;
+  text-wrap: balance;
+}
+
+/* Ajuste para móviles */
+@media (max-width: 480px) {
+  .gate-row-interactiva {
+    flex-direction: column;
+    min-height: 250px; /* Da espacio para que el botón salte */
+  }
+}

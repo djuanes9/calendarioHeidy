@@ -1,0 +1,55 @@
+
+/* Calendario de adviento para Heidy */
+.calendario-wrap { align-items: start; padding-top: 34px; padding-bottom: 34px; }
+.calendario-panel {
+  width: min(900px, 100%); background: rgba(255,255,255,.94);
+  border: 1px solid #f8dce8; border-radius: 26px; padding: clamp(20px,4vw,42px);
+  box-shadow: 0 22px 70px rgba(119,48,79,.10);
+}
+.cabecera-calendario { max-width: 650px; margin: 0 auto 28px; text-align: center; }
+.adorno { color: #ed78a8; font-size: 38px; line-height: 1; margin-bottom: 10px; }
+.sobrelinea { color: #b56b8a; letter-spacing: 3px; font-size: 10px; font-weight: 700; }
+.cabecera-calendario h1 { color: #8f345b; font-size: clamp(30px,5vw,44px); margin: 5px 0 10px; }
+.cabecera-calendario .intro { max-width: 590px; color: #68545d; }
+.progreso { max-width: 340px; margin: 20px auto 0; color: #9c647c; font-size: 12px; }
+.barra-progreso { height: 7px; background: #f8e5ed; border-radius: 20px; margin-top: 8px; overflow: hidden; }
+.barra-progreso span { display: block; height: 100%; background: linear-gradient(90deg,#e98ab0,#c45b86); border-radius: inherit; transition: width .3s ease; }
+.calendario-grid { display: grid; grid-template-columns: repeat(6,minmax(0,1fr)); gap: 12px; }
+.dia-card {
+  min-height: 112px; border: 1px solid #f2dce5; border-radius: 17px;
+  background: linear-gradient(145deg,#fff,#fff5f8); color: #8f345b;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 5px; cursor: pointer; box-shadow: 0 5px 14px rgba(128,54,84,.06);
+  transition: transform .18s ease, box-shadow .18s ease, background .18s ease;
+}
+.dia-card.desbloqueado:hover { transform: translateY(-4px); box-shadow: 0 12px 22px rgba(128,54,84,.13); }
+.dia-card.bloqueado { cursor: not-allowed; background: #f7f5f6; color: #b8aeb2; border-color: #eee9eb; }
+.dia-card.leido { background: linear-gradient(145deg,#fff0f6,#ffe1ec); border-color: #efb8ce; }
+.dia-numero { font-size: 24px; font-weight: 700; }
+.dia-icono { font-size: 18px; }
+.dia-estado { font-size: 10px; letter-spacing: .5px; text-transform: uppercase; font-weight: 700; }
+.pie-calendario { text-align: center; color: #a87a8e; font-size: 12px; margin: 24px 0 0; }
+.nota-overlay { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: 18px; background: rgba(59,32,44,.42); backdrop-filter: blur(5px); }
+.nota-modal {
+  width: min(560px,100%); position: relative; text-align: center; padding: 42px 30px 26px;
+  border-radius: 24px; background: #fffdfd; box-shadow: 0 25px 80px rgba(40,15,27,.25);
+  border: 1px solid #f5dce6; animation: rise .28s ease both;
+}
+.nota-sello { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; margin: 0 auto 14px; background: #fff0f5; color: #d76f99; font-size: 26px; }
+.nota-fecha { color: #b87994; font-size: 10px; font-weight: 700; letter-spacing: 2px; }
+.nota-modal h2 { color: #913d60; font-size: clamp(23px,4vw,30px); margin: 10px 0 18px; }
+.nota-mensaje { white-space: pre-line; color: #594750; font-size: 17px; line-height: 1.85; margin: 0 auto; }
+.firma { color: #b76a8b; font-family: Georgia,serif; font-style: italic; margin: 22px 0; }
+.cerrar-nota { position: absolute; right: 14px; top: 10px; border: 0; background: transparent; color: #a36b82; font-size: 30px; cursor: pointer; }
+.nota-navegacion { display: flex; justify-content: space-between; gap: 12px; margin-top: 18px; }
+.nota-navegacion button:disabled { opacity: .35; cursor: not-allowed; transform: none; }
+@media (max-width: 650px) {
+  .calendario-grid { grid-template-columns: repeat(4,minmax(0,1fr)); gap: 8px; }
+  .dia-card { min-height: 94px; border-radius: 14px; }
+  .dia-numero { font-size: 21px; }
+}
+@media (max-width: 380px) {
+  .calendario-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  .nota-modal { padding: 38px 20px 22px; }
+  .nota-mensaje { font-size: 15px; }
+}
