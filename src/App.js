@@ -58,13 +58,14 @@ export default function App() {
     <main className="wrap calendario-wrap">
       <section className="calendario-panel">
         <div className="cabecera-calendario">
-          <div className="adorno">♡</div>
+          <div className="adorno">🍉</div>
           <p className="sobrelinea">UN DETALLE PARA CADA DÍA</p>
           <h1>Para Heidy 🤍</h1>
           <p className="intro">
             Quería que este diciembre tuviera algo especial para ti.
             Así como a veces te dejo notitas en el trabajo, aquí tienes
-            una para descubrir cada día. Ábrela cuando llegue su momento.
+            un regalito para descubrir cada día. Cada sorpresa está envuelta
+            especialmente para ti.
           </p>
           <div className="progreso">
             <span>{leidas} de 31 notitas descubiertas</span>
@@ -88,11 +89,15 @@ export default function App() {
                 aria-label={`Día ${dia}${desbloqueado ? ", abrir nota" : ", todavía cerrado"}`}
               >
                 <span className="dia-numero">{String(dia).padStart(2, "0")}</span>
-                <span className="dia-icono">
-                  {leido ? "♥" : desbloqueado ? "✉" : "🔒"}
-                </span>
+                {leido ? (
+                  <span className="dia-corazon" aria-hidden="true">♥</span>
+                ) : (
+                  <span className="regalo-icono" aria-hidden="true">
+                    <span className="regalo-lazo" />
+                  </span>
+                )}
                 <span className="dia-estado">
-                  {leido ? "Leída" : desbloqueado ? "Abrir" : "Pronto"}
+                  {leido ? "Leída" : desbloqueado ? "Descubrir" : "Pronto"}
                 </span>
               </button>
             );

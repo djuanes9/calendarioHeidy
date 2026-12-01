@@ -1,55 +1,118 @@
-
-/* Calendario de adviento para Heidy */
-.calendario-wrap { align-items: start; padding-top: 34px; padding-bottom: 34px; }
+/* Identidad visual sandía + rosa de Sweet Bettel */
+:root {
+  --sandia-verde: #249987;
+  --sandia-verde-oscuro: #176f64;
+  --sandia-rosa: #f2a9bd;
+  --sandia-rosa-claro: #fbe1e8;
+  --crema: #fffaf5;
+  --tinta: #385b55;
+}
+body {
+  background:
+    radial-gradient(ellipse at 8% 8%, rgba(242,169,189,.34), transparent 30%),
+    radial-gradient(ellipse at 92% 90%, rgba(36,153,135,.22), transparent 32%),
+    #fff8f5 !important;
+}
+.calendario-wrap { align-items: start; padding: 34px 16px 48px; }
 .calendario-panel {
-  width: min(900px, 100%); background: rgba(255,255,255,.94);
-  border: 1px solid #f8dce8; border-radius: 26px; padding: clamp(20px,4vw,42px);
-  box-shadow: 0 22px 70px rgba(119,48,79,.10);
+  width: min(940px, 100%);
+  background: rgba(255,250,245,.96);
+  border: 2px solid rgba(36,153,135,.18);
+  border-radius: 30px;
+  padding: clamp(20px,4vw,44px);
+  box-shadow: 0 24px 70px rgba(23,111,100,.12);
+  position: relative;
+  overflow: hidden;
 }
-.cabecera-calendario { max-width: 650px; margin: 0 auto 28px; text-align: center; }
-.adorno { color: #ed78a8; font-size: 38px; line-height: 1; margin-bottom: 10px; }
-.sobrelinea { color: #b56b8a; letter-spacing: 3px; font-size: 10px; font-weight: 700; }
-.cabecera-calendario h1 { color: #8f345b; font-size: clamp(30px,5vw,44px); margin: 5px 0 10px; }
-.cabecera-calendario .intro { max-width: 590px; color: #68545d; }
-.progreso { max-width: 340px; margin: 20px auto 0; color: #9c647c; font-size: 12px; }
-.barra-progreso { height: 7px; background: #f8e5ed; border-radius: 20px; margin-top: 8px; overflow: hidden; }
-.barra-progreso span { display: block; height: 100%; background: linear-gradient(90deg,#e98ab0,#c45b86); border-radius: inherit; transition: width .3s ease; }
-.calendario-grid { display: grid; grid-template-columns: repeat(6,minmax(0,1fr)); gap: 12px; }
+.calendario-panel::before,
+.calendario-panel::after {
+  content: "✿";
+  position: absolute;
+  color: rgba(242,169,189,.45);
+  font-size: 76px;
+  pointer-events: none;
+}
+.calendario-panel::before { top: 8px; left: 18px; transform: rotate(-18deg); }
+.calendario-panel::after { right: 18px; bottom: 8px; transform: rotate(18deg); }
+.cabecera-calendario { max-width: 660px; margin: 0 auto 30px; text-align: center; position: relative; z-index: 1; }
+.adorno { font-size: 38px; line-height: 1; margin-bottom: 12px; filter: drop-shadow(0 3px 2px rgba(23,111,100,.12)); }
+.sobrelinea { color: var(--sandia-verde); letter-spacing: 3px; font-size: 10px; font-weight: 800; }
+.cabecera-calendario h1 { color: var(--sandia-verde-oscuro); font-family: Georgia,serif; font-size: clamp(32px,5vw,47px); margin: 6px 0 12px; }
+.cabecera-calendario .intro { max-width: 590px; color: #6d6961; line-height: 1.75; margin-inline: auto; }
+.progreso { max-width: 340px; margin: 20px auto 0; color: var(--sandia-verde-oscuro); font-size: 12px; font-weight: 600; }
+.barra-progreso { height: 8px; background: #f5dce3; border-radius: 20px; margin-top: 8px; overflow: hidden; }
+.barra-progreso span { display: block; height: 100%; background: linear-gradient(90deg,var(--sandia-rosa),var(--sandia-verde)); border-radius: inherit; transition: width .3s ease; }
+.calendario-grid { display: grid; grid-template-columns: repeat(6,minmax(0,1fr)); gap: 13px; position: relative; z-index: 1; }
 .dia-card {
-  min-height: 112px; border: 1px solid #f2dce5; border-radius: 17px;
-  background: linear-gradient(145deg,#fff,#fff5f8); color: #8f345b;
+  min-height: 124px; border: 1px solid #f1c9d5; border-radius: 18px;
+  background: linear-gradient(155deg,#fffefd,#fff0f4); color: var(--sandia-verde-oscuro);
   display: flex; flex-direction: column; align-items: center; justify-content: center;
-  gap: 5px; cursor: pointer; box-shadow: 0 5px 14px rgba(128,54,84,.06);
-  transition: transform .18s ease, box-shadow .18s ease, background .18s ease;
+  gap: 7px; cursor: pointer; box-shadow: 0 6px 14px rgba(130,79,91,.08);
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+  position: relative; overflow: hidden;
 }
-.dia-card.desbloqueado:hover { transform: translateY(-4px); box-shadow: 0 12px 22px rgba(128,54,84,.13); }
-.dia-card.bloqueado { cursor: not-allowed; background: #f7f5f6; color: #b8aeb2; border-color: #eee9eb; }
-.dia-card.leido { background: linear-gradient(145deg,#fff0f6,#ffe1ec); border-color: #efb8ce; }
-.dia-numero { font-size: 24px; font-weight: 700; }
-.dia-icono { font-size: 18px; }
-.dia-estado { font-size: 10px; letter-spacing: .5px; text-transform: uppercase; font-weight: 700; }
-.pie-calendario { text-align: center; color: #a87a8e; font-size: 12px; margin: 24px 0 0; }
-.nota-overlay { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: 18px; background: rgba(59,32,44,.42); backdrop-filter: blur(5px); }
+.dia-card::before { content:""; position:absolute; inset:0 0 auto; height:5px; background:var(--sandia-verde); opacity:.8; }
+.dia-card.desbloqueado:hover { transform: translateY(-5px) rotate(-1deg); box-shadow: 0 14px 24px rgba(36,153,135,.17); border-color:var(--sandia-verde); }
+.dia-card.bloqueado { cursor: not-allowed; background: linear-gradient(155deg,#fffaf7,#f8e9e9); color: #9b8987; opacity:.78; }
+.dia-card.leido { background: linear-gradient(145deg,#e3f4ed,#f8fffa); border-color:#9bcfc0; }
+.dia-card.leido::before { background:var(--sandia-rosa); }
+.dia-numero { font-family: Georgia,serif; font-size: 25px; font-weight: 700; line-height:1; }
+.dia-estado { font-size: 9px; letter-spacing: 1px; text-transform: uppercase; font-weight: 800; }
+.regalo-icono {
+  width: 34px; height: 27px; display:block; position:relative; margin: 4px 0 2px;
+  background: linear-gradient(90deg,#f3a7bd 0 42%,#fff0f3 42% 58%,#f3a7bd 58%);
+  border:1px solid #df8fa8; border-radius:3px;
+  box-shadow: 0 3px 0 rgba(153,74,98,.13);
+}
+.regalo-icono::before {
+  content:""; position:absolute; left:-3px; right:-3px; top:-6px; height:8px;
+  background:linear-gradient(90deg,#249987 0 42%,#d8f1e8 42% 58%,#249987 58%);
+  border:1px solid #18796d; border-radius:3px;
+}
+.regalo-icono::after {
+  content:""; position:absolute; width:17px; height:10px; left:7px; top:-15px;
+  border:3px solid #249987; border-radius:12px 12px 3px 12px;
+  transform:rotate(-20deg);
+}
+.regalo-lazo::before {
+  content:""; position:absolute; width:17px; height:10px; left:10px; top:-15px;
+  border:3px solid #249987; border-radius:12px 12px 12px 3px;
+  transform:rotate(20deg);
+}
+.dia-corazon { color:#e77f9f; font-size:25px; line-height:1.2; margin:5px 0; text-shadow:0 2px 0 #fff; }
+.pie-calendario { text-align:center; color:#6b9f92; font-size:12px; margin:26px 0 0; position:relative; z-index:1; }
+.nota-overlay { position:fixed; inset:0; z-index:100; display:grid; place-items:center; padding:18px; background:rgba(17,73,65,.48); backdrop-filter:blur(6px); }
 .nota-modal {
-  width: min(560px,100%); position: relative; text-align: center; padding: 42px 30px 26px;
-  border-radius: 24px; background: #fffdfd; box-shadow: 0 25px 80px rgba(40,15,27,.25);
-  border: 1px solid #f5dce6; animation: rise .28s ease both;
+  width:min(560px,100%); position:relative; text-align:center; padding:42px 30px 26px;
+  border-radius:26px; background:var(--crema); box-shadow:0 25px 80px rgba(20,67,60,.28);
+  border:2px solid #b9ded2; animation:rise .28s ease both;
 }
-.nota-sello { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; margin: 0 auto 14px; background: #fff0f5; color: #d76f99; font-size: 26px; }
-.nota-fecha { color: #b87994; font-size: 10px; font-weight: 700; letter-spacing: 2px; }
-.nota-modal h2 { color: #913d60; font-size: clamp(23px,4vw,30px); margin: 10px 0 18px; }
-.nota-mensaje { white-space: pre-line; color: #594750; font-size: 17px; line-height: 1.85; margin: 0 auto; }
-.firma { color: #b76a8b; font-family: Georgia,serif; font-style: italic; margin: 22px 0; }
-.cerrar-nota { position: absolute; right: 14px; top: 10px; border: 0; background: transparent; color: #a36b82; font-size: 30px; cursor: pointer; }
-.nota-navegacion { display: flex; justify-content: space-between; gap: 12px; margin-top: 18px; }
-.nota-navegacion button:disabled { opacity: .35; cursor: not-allowed; transform: none; }
-@media (max-width: 650px) {
-  .calendario-grid { grid-template-columns: repeat(4,minmax(0,1fr)); gap: 8px; }
-  .dia-card { min-height: 94px; border-radius: 14px; }
-  .dia-numero { font-size: 21px; }
+.nota-modal::before { content:""; position:absolute; inset:9px; border:1px dashed #efb2c4; border-radius:19px; pointer-events:none; }
+.nota-sello { width:48px; height:48px; border-radius:50%; display:grid; place-items:center; margin:0 auto 14px; background:#e4f4ee; color:var(--sandia-verde); font-size:26px; position:relative; }
+.nota-fecha { color:var(--sandia-verde); font-size:10px; font-weight:800; letter-spacing:2px; position:relative; }
+.nota-modal h2 { color:var(--sandia-verde-oscuro); font-family:Georgia,serif; font-size:clamp(24px,4vw,31px); margin:10px 0 18px; position:relative; }
+.nota-mensaje { white-space:pre-line; color:#5f5a54; font-size:17px; line-height:1.85; margin:0 auto; position:relative; }
+.firma { color:#d77f9d; font-family:Georgia,serif; font-style:italic; margin:22px 0; position:relative; }
+.cerrar-nota { position:absolute; right:14px; top:10px; border:0; background:transparent; color:var(--sandia-verde); font-size:30px; cursor:pointer; z-index:2; }
+.nota-navegacion { display:flex; justify-content:space-between; gap:12px; margin-top:18px; position:relative; }
+.nota-navegacion button { border-radius:30px; }
+.nota-navegacion button:disabled { opacity:.35; cursor:not-allowed; transform:none; }
+@media(max-width:650px) {
+ .calendario-grid { grid-template-columns:repeat(4,minmax(0,1fr)); gap:9px; }
+ .dia-card { min-height:105px; border-radius:15px; }
+ .dia-numero { font-size:22px; }
 }
-@media (max-width: 380px) {
-  .calendario-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
-  .nota-modal { padding: 38px 20px 22px; }
-  .nota-mensaje { font-size: 15px; }
+@media(max-width:380px) {
+ .calendario-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+ .nota-modal { padding:38px 20px 22px; }
+ .nota-mensaje { font-size:15px; }
+}
+
+.nota-navegacion .btn.principal, .nota-navegacion .pill {
+  background: var(--sandia-verde) !important;
+  border-color: var(--sandia-verde) !important;
+  color: #fff !important;
+}
+.nota-navegacion .btn.principal:hover, .nota-navegacion .pill:hover {
+  background: var(--sandia-verde-oscuro) !important;
 }
