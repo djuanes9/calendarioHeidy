@@ -53,7 +53,6 @@ export default function App() {
     );
   }
 
-  const hoy = new Date();
 
   return (
     <main className="wrap calendario-wrap">
