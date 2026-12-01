@@ -54,7 +54,6 @@ export default function App() {
   }
 
   const hoy = new Date();
-  const enDiciembre = hoy.getMonth() === 11 && hoy.getFullYear() === 2026;
 
   return (
     <main className="wrap calendario-wrap">
