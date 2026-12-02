@@ -60,10 +60,11 @@ export default function App() {
         <div className="cabecera-calendario">
           <div className="adorno">🍉</div>
           <p className="sobrelinea">Espero que te guste</p>
-          <h1>Para Heidy 🤍</h1>
+          <h1>Para mi Heidy hermosa ❤️</h1>
           <p className="intro">
             Así como a veces te dejo notitas en el trabajo y las guardas en el estuche de tu celular,
-            pense en hacerte esto para que lo vayas abriendo cada día y sepas que cada día te quiero más.
+            pense en hacerte esto para que lo vayas abriendo cada día y sepas que siempre habrán mas razones
+            por las que eres especial.
           </p>
           <div className="progreso">
             <span>{leidas} de 31 notas abiertas</span>
@@ -109,9 +110,7 @@ export default function App() {
             <button className="cerrar-nota" onClick={() => setNotaAbierta(null)} aria-label="Cerrar nota">×</button>
             <div className="nota-sello">♡</div>
             <p className="nota-fecha">DICIEMBRE · DÍA {String(notaAbierta.dia).padStart(2, "0")}</p>
-            <h2 id="nota-titulo">{notaAbierta.titulo}</h2>
             <p className="nota-mensaje">{notaAbierta.mensaje}</p>
-            <p className="firma">Con cariño, siempre 🤍</p>
             <div className="nota-navegacion">
               <button className="pill" onClick={() => cambiarNota(-1)} disabled={notaAbierta.dia === 1 || !isDayUnlocked(notaAbierta.dia - 1)}>← Anterior</button>
               <button className="btn principal" onClick={() => cambiarNota(1)} disabled={notaAbierta.dia === 31 || !isDayUnlocked(notaAbierta.dia + 1)}>Siguiente →</button>

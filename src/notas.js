@@ -1,5 +1,5 @@
 export const NOTAS = [
-  { dia: 1, titulo: "Una sonrisa para empezar", mensaje: "Espero que hoy encuentres muchos motivos para sonreír. Y si el día se pone pesado, recuerda que hay alguien que está pensando en ti con muchísimo cariño." },
+  { dia: 1, titulo: "Una sonrisa para empezar", mensaje: "Sé que hay muchas personas que se fijan en ti, pero yo quisiera que te quedaras conmigo. Te quiero mucho, me encanta tenerte en mi vida y quiero hacerte feliz, cuidarte y seguir llenándote de pequeñas notitas. Espero que sigamos eligiéndonos. ❤️" },
   { dia: 2, titulo: "Tu forma de ser", mensaje: "Me gusta esa manera tan tuya de hacer especiales hasta los momentos más sencillos. No dejes nunca de ser tú." },
   { dia: 3, titulo: "Un pequeño recordatorio", mensaje: "No tienes que poder con todo todos los días. También mereces descansar, respirar y dejar que te cuiden." },
   { dia: 4, titulo: "Tu alegría", mensaje: "Ojalá hoy algo bonito te sorprenda. Y si no, aquí va mi intento de sacarte una sonrisa desde lejos." },
