@@ -64,7 +64,7 @@ export default function App() {
           <p className="intro">
             Así como a veces te dejo notitas en el trabajo y las guardas en el estuche de tu celular,
             pense en hacerte esto para que lo vayas abriendo cada día y sepas que siempre habrán mas razones
-            por las que eres especial.
+            por las que eres especial en mi vida.
           </p>
           <div className="progreso">
             <span>{leidas} de 31 notas abiertas</span>
@@ -98,7 +98,7 @@ export default function App() {
         </div>
 
         <p className="pie-calendario">
-          Te quiero.                   Att: Juan.
+          Te quiero ❤️ (Ahora si sale bien dibujado el corazón).                   Att: Juan.
         </p>
       </section>
 
