@@ -1,7 +1,7 @@
 export const NOTAS = [
   { dia: 1, titulo: "Una sonrisa para empezar", mensaje: "Sé que hay muchas personas que se fijan en ti, pero yo quisiera que te quedaras conmigo. Te quiero mucho, me encanta tenerte en mi vida y quiero hacerte feliz, cuidarte y darte todo el amor del mundo. Espero que sigamos eligiéndonos. ❤️" },
   { dia: 2, titulo: "Tu forma de ser", mensaje: "Tienes los ojos más lindos del mundo y una sonrisa que me encanta. Siempre que te veo quisiera llenarte de besos, pero por ahora me toca conformarme con dejarte esta nota. Cuando nos veamos te daré todos los besos pendientes ya que en tu trabajo no puedo dartelos :(" },
-  { dia: 3, titulo: "Un pequeño recordatorio", mensaje: "No tienes que poder con todo todos los días. También mereces descansar, respirar y dejar que te cuiden." },
+  { dia: 3, titulo: "Un pequeño recordatorio", mensaje: "Desde que vine a trabajar a Sacha, sabes que verte se ha convertido en una de mis partes favoritas del día. A veces quisiera que el tiempo pasara más despacio para poder disfrutar un poquito más de ti. Por eso, si te soy sincero, ahora tengo una razón muy bonita para no querer irme nunca de aquí" },
   { dia: 4, titulo: "Tu alegría", mensaje: "Ojalá hoy algo bonito te sorprenda. Y si no, aquí va mi intento de sacarte una sonrisa desde lejos." },
   { dia: 5, titulo: "Un abrazo pendiente", mensaje: "Te debo un abrazo de esos que duran un poquito más y hacen que por un momento todo esté bien." },
   { dia: 6, titulo: "Admiro tu esfuerzo", mensaje: "Sé que tienes días ocupados y responsabilidades. Quiero que sepas que admiro todo el esfuerzo que pones en lo que haces." },
