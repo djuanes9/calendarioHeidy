@@ -59,16 +59,14 @@ export default function App() {
       <section className="calendario-panel">
         <div className="cabecera-calendario">
           <div className="adorno">🍉</div>
-          <p className="sobrelinea">UN DETALLE PARA CADA DÍA</p>
+          <p className="sobrelinea">Espero que te guste</p>
           <h1>Para Heidy 🤍</h1>
           <p className="intro">
-            Quería que este diciembre tuviera algo especial para ti.
-            Así como a veces te dejo notitas en el trabajo, aquí tienes
-            un regalito para descubrir cada día. Cada sorpresa está envuelta
-            especialmente para ti.
+            Así como a veces te dejo notitas en el trabajo y las guardas en el estuche de tu celular,
+            pense en hacerte esto para que lo vayas abriendo cada día y sepas que cada día te quiero más.
           </p>
           <div className="progreso">
-            <span>{leidas} de 31 notitas descubiertas</span>
+            <span>{leidas} de 31 notas abiertas</span>
             <div className="barra-progreso">
               <span style={{ width: `${(leidas / 31) * 100}%` }} />
             </div>
@@ -99,7 +97,7 @@ export default function App() {
         </div>
 
         <p className="pie-calendario">
-          Hecho con cariño, una notita a la vez. ✨
+          Te quiero.                   Att: Juan.
         </p>
       </section>
 
