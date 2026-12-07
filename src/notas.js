@@ -5,7 +5,7 @@ export const NOTAS = [
   { dia: 4, titulo: "Tu alegría", mensaje: "Cuando me preguntaste a qué edad quería ser papá, me puse a imaginar ese futuro y, sin darme cuenta, te imaginé a ti a mi lado. Creo que por eso se me salió espontáneamente ese te amo. Ya lo sentía, pero imaginar una vida así contigo hizo que esas palabras salieran solitas de mi corazón. ❤️" },
   { dia: 5, titulo: "Un abrazo pendiente", mensaje: "Quizás no pueda resolver todos tus problemas, pero quiero que sepas que siempre voy a estar para ti, tomarte de la mano y acompañarte. No tienes que enfrentarlo todo sola mi vida." },
   { dia: 6, titulo: "Admiro tu esfuerzo", mensaje: "Sé que tienes días ocupados y responsabilidades. Quiero que sepas que admiro todo el esfuerzo que pones en lo que haces." },
-  { dia: 7, titulo: "Un día bonito", mensaje: "No hace falta que pase algo extraordinario para que el día sea especial. A veces basta con una conversación contigo." },
+  { dia: 7, titulo: "Un día bonito", mensaje: "Me gustan los lunes porque puedo verte desde temprano. Me hace muy feliz llegar y encontrarme con tu sonrisa; no sabes lo bonito que es empezar el día así. Quisiera que todas mis mañanas comenzaran contigo. ❤️" },
   { dia: 8, titulo: "Gracias", mensaje: "Gracias por compartir conmigo tus días, tus historias y esos pequeños detalles que quizá para ti pasan desapercibidos, pero que yo valoro." },
   { dia: 9, titulo: "Tu mirada", mensaje: "Hay miradas que transmiten tranquilidad. La tuya tiene esa capacidad de quedarse conmigo incluso cuando ya no estamos juntos." },
   { dia: 10, titulo: "Pausa para ti", mensaje: "Haz una pausa, toma agüita y respira. Esta notita es una pequeña excusa para recordarte que también debes consentirte." },
