@@ -8,7 +8,7 @@ export const NOTAS = [
   { dia: 7, titulo: "Un día bonito", mensaje: "Me gustan los lunes porque puedo verte desde temprano. Me hace muy feliz llegar y encontrarme con tu sonrisa; no sabes lo bonito que es empezar el día así. Quisiera que todas mis mañanas comenzaran contigo mi vida. ❤️" },
   { dia: 8, titulo: "Gracias", mensaje: "Gracias por compartir conmigo tus días, tus historias y esos pequeños detalles que quizá para ti pasan desapercibidos, pero que yo valoro. Te amo mucho corazoncito ❤️" },
   { dia: 9, titulo: "Tu mirada", mensaje: "Hay miradas que transmiten tranquilidad. La tuya tiene esa capacidad de quedarse conmigo incluso cuando ya no estamos juntos." },
-  { dia: 10, titulo: "Pausa para ti", mensaje: "Haz una pausa, toma agüita y respira. Esta notita es una pequeña excusa para recordarte que también debes consentirte." },
+  { dia: 10, titulo: "Pausa para ti", mensaje: "Lo mío contigo fue amor a primera vista. Desde que te vi por primera vez no dejé de pensarte. Cuando me tocó ir a Quito y luego estuve de descanso en Lago, solo quería volver a Sacha para verte otra vez. Desde el principio quería estar contigo, y hoy me hace feliz saber que no me equivoqué al elegirte. ❤️" },
   { dia: 11, titulo: "Me haces bien", mensaje: "Me gusta cómo se siente tenerte en mi vida. Gracias por los ratitos, las risas y la confianza que vamos construyendo." },
   { dia: 12, titulo: "Un deseo", mensaje: "Deseo que hoy te salga bien eso que tienes pendiente y que al final del día puedas sentirte orgullosa de ti." },
   { dia: 13, titulo: "Mitad de camino", mensaje: "Ya vamos por la mitad de diciembre. Ojalá estas pequeñas notas te estén acompañando y te recuerden lo mucho que te aprecio." },
